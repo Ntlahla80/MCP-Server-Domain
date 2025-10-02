@@ -1,0 +1,6 @@
+fastmcp>=2.0
+uvicorn
+pylint
+astor
+black         
+httpx 
